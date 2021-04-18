@@ -1,6 +1,8 @@
 ![enter image description here](https://i.imgur.com/tltZxOY.png)
 # clickerCounter
-clickerCounter is a counter that counts your left-clicks and spacebar keystrokes. Each keystroke adds 1 to the score and will show.         
+clickerCounter is a counter that counts your left-clicks and spacebar keystrokes. Each keystroke adds 1 to the score and will show.
+## clickerCounter Score Label
+The clickerCounter score label displays the score you currently have.         
 ## clickerCounter Button
 The clickerCounter button is pre-selected and you can press spacebar to make the counter go up. Another way to trigger the clickerCounter Button is to left click on it and it will make the counter go up as well. 
 ## clickerReset Button
