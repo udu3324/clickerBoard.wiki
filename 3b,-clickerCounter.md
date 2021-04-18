@@ -14,5 +14,5 @@ clickerReset has a auto save function where it saves the newest high score in cl
 > "> User has scored a new high score of " + save.highestCount0 + " points. \n"            
 > "\n"      
       
-## Highest Score Label
-The highest score label displays the highest score scored in clickerCounter.        
+## Info Label
+The info label displays the highest score scored in clickerCounter.   
